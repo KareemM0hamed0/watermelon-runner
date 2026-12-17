@@ -4,6 +4,12 @@
 
 A 3D endless runner starring an Egyptian watermelon in red sneakers, sprinting from the alley to the rooftops, through the green tunnel, and into the giant kitchen. Collect seeds and watermelon slices — and don't crash!
 
+## 🎮 العب دلوقتي / Play now
+
+**[▶️ العب بطيخة رنر أونلاين](https://watermelon-runner.vercel.app)** — من غير تحميل ولا تسجيل دخول، على الموبايل أو الكمبيوتر.
+
+**[▶️ Play Watermelon Runner online](https://watermelon-runner.vercel.app)** — no download, no sign-in, on mobile or desktop.
+
 ## المميزات / Features
 
 - 🏃‍♀️ جري لا نهائي بثلاث حارات مع سرعة بتزيد كل ما تتقدم / Three-lane endless running with speed that ramps up as you go
